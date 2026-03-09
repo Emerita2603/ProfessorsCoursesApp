@@ -36,64 +36,53 @@ Este proyecto fue desarrollado con fines educativos para practicar:
 
 El proyecto sigue el patrón **MVVM (Model - View - ViewModel)** para mantener el código organizado, escalable y fácil de mantener.
 
-
+```text
 UI (Compose Screens)
-↓
+       ↓
 ViewModel
-↓
+       ↓
 DAO
-↓
+       ↓
 Room Database
-
-
----
-
-# 📂 Estructura del proyecto
-
-
+📂 Estructura del proyecto
 com.tarea.professorscoursesapp
 │
 ├── data
-│ ├── model
-│ │ ├── Professor.kt
-│ │ ├── Course.kt
-│ │ └── ProfessorWithCourses.kt
-│ │
-│ ├── dao
-│ │ ├── ProfessorDao.kt
-│ │ └── CourseDao.kt
-│ │
-│ └── database
-│ └── AppDatabase.kt
+│   ├── model
+│   │   ├── Professor.kt
+│   │   ├── Course.kt
+│   │   └── ProfessorWithCourses.kt
+│   │
+│   ├── dao
+│   │   ├── ProfessorDao.kt
+│   │   └── CourseDao.kt
+│   │
+│   └── database
+│       └── AppDatabase.kt
 │
 ├── ui
-│ ├── navigation
-│ │ └── AppNavigation.kt
-│ │
-│ ├── screens
-│ │ ├── ProfessorListScreen.kt
-│ │ ├── AddProfessorScreen.kt
-│ │ ├── CourseListScreen.kt
-│ │ └── AddCourseScreen.kt
-│ │
-│ └── viewmodel
-│ ├── ProfessorViewModel.kt
-│ └── CourseViewModel.kt
+│   ├── navigation
+│   │   └── AppNavigation.kt
+│   │
+│   ├── screens
+│   │   ├── ProfessorListScreen.kt
+│   │   ├── AddProfessorScreen.kt
+│   │   ├── CourseListScreen.kt
+│   │   └── AddCourseScreen.kt
+│   │
+│   └── viewmodel
+│       ├── ProfessorViewModel.kt
+│       └── CourseViewModel.kt
 │
 └── MainActivity.kt
+🗄️ Base de datos (Room)
 
+Se utiliza Room Database para almacenar la información de profesores y cursos de forma local en el dispositivo.
 
----
-
-# 🗄️ Base de datos (Room)
-
-Se utiliza **Room Database** para almacenar la información de profesores y cursos de forma local en el dispositivo.
-
-## Entidad: Professor
+Entidad: Professor
 
 Representa a un profesor.
 
-```kotlin
 @Entity(tableName = "professors")
 data class Professor(
     @PrimaryKey(autoGenerate = true)
@@ -255,11 +244,15 @@ add_course
 🔧 Funcionalidades implementadas
 
 ✔ Crear profesor
+
 ✔ Ver lista de profesores
+
 ✔ Eliminar profesor
 
 ✔ Crear curso
+
 ✔ Ver lista de cursos
+
 ✔ Eliminar curso
 
 ✔ Relación entre profesores y cursos
@@ -272,10 +265,13 @@ add_course
 
 📸 Ejemplo de uso
 
-1️⃣ Crear un profesor
-2️⃣ Obtener su ID generado automáticamente
-3️⃣ Crear un curso asignando ese ID de profesor
-4️⃣ Visualizar cursos registrados
+Crear un profesor
+
+Obtener su ID generado automáticamente
+
+Crear un curso asignando ese ID de profesor
+
+Visualizar cursos registrados
 
 🎓 Objetivo del proyecto
 
